@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/os-lab4/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

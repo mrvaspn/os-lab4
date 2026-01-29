@@ -1,0 +1,4 @@
+build/
+*.exe
+*.log
+sensor_data.txt

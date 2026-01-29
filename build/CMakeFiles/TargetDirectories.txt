@@ -1,0 +1,4 @@
+C:/os-lab4/build/CMakeFiles/sensor_simulator.dir
+C:/os-lab4/build/CMakeFiles/logger.dir
+C:/os-lab4/build/CMakeFiles/edit_cache.dir
+C:/os-lab4/build/CMakeFiles/rebuild_cache.dir
